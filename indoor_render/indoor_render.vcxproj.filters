@@ -14,4 +14,106 @@
       <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
     </Filter>
   </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="..\source\main.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_demo.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_draw.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_impl_glut.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_impl_opengl3.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_tables.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+    <ClCompile Include="..\source\imgui\imgui_widgets.cpp">
+      <Filter>來源檔案</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\source\glsl\areaLight.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\areaLight.vs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\bloom.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\deferred.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\depth_fragment.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\depth_geometry.gs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\depth_vertex.vs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\framebuffer_reader.vs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\gaussian_blur.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\point_light.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\render.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\render.vs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\shadow.fs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+    <None Include="..\source\glsl\shadow.vs.glsl">
+      <Filter>來源檔案</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\source\imgui\imconfig.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imgui.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imgui_impl_glut.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imgui_impl_opengl3.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imgui_impl_opengl3_loader.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imgui_internal.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imstb_rectpack.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imstb_textedit.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\imgui\imstb_truetype.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+    <ClInclude Include="..\source\other\LTC_Matrix.h">
+      <Filter>標頭檔</Filter>
+    </ClInclude>
+  </ItemGroup>
 </Project>

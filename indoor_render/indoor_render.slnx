@@ -1,7 +1,8 @@
 <Solution>
   <Configurations>
+    <Platform Name="Win32" />
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="indoor_render.vcxproj" />
+  <Project Path="indoor_render.vcxproj" Id="6d3170ce-2358-4a3e-931e-45b4fc71a442" />
 </Solution>

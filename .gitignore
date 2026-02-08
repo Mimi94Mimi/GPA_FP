@@ -1,1 +1,6 @@
 indoor_render/.vs
+indoor_render/Debug
+indoor_render/indoor_render
+externals
+assets
+.vscode
